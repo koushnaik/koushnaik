@@ -1,23 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="202" viewBox="0 0 1000 202" role="img" aria-label="Repository languages">
-<rect x="1" y="1" width="998" height="200" rx="18" fill="#101827" stroke="#26394f"/>
-<text x="26" y="40" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#ecf5ff" font-weight="700" text-anchor="start">Repository languages</text>
-<text x="26" y="65" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#a9bdcf" font-weight="400" text-anchor="start">Code-size distribution · public owned, non-fork repositories</text>
+<rect x="1" y="1" width="998" height="200" rx="18" fill="#171529" stroke="#3a3158"/>
+<text x="26" y="40" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#f5f0ff" font-weight="700" text-anchor="start">Repository languages</text>
+<text x="26" y="65" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#c4b9dc" font-weight="400" text-anchor="start">Code-size distribution · public owned, non-fork repositories</text>
 <rect x="26" y="87" width="538.666963738038" height="17" rx="0" fill="#f1e05a"/>
 <rect x="26" y="122" width="12" height="12" rx="3" fill="#f1e05a"/>
-<text x="46" y="132" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#ecf5ff" font-weight="400" text-anchor="start">JavaScript · 56.8%</text>
+<text x="46" y="132" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#f5f0ff" font-weight="400" text-anchor="start">JavaScript · 56.8%</text>
 <rect x="564.666963738038" y="87" width="163.0635760241398" height="17" rx="0" fill="#3178c6"/>
 <rect x="345" y="122" width="12" height="12" rx="3" fill="#3178c6"/>
-<text x="365" y="132" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#ecf5ff" font-weight="400" text-anchor="start">TypeScript · 17.2%</text>
+<text x="365" y="132" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#f5f0ff" font-weight="400" text-anchor="start">TypeScript · 17.2%</text>
 <rect x="727.7305397621778" y="87" width="124.29773153000008" height="17" rx="0" fill="#3572a5"/>
 <rect x="664" y="122" width="12" height="12" rx="3" fill="#3572a5"/>
-<text x="684" y="132" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#ecf5ff" font-weight="400" text-anchor="start">Python · 13.1%</text>
+<text x="684" y="132" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#f5f0ff" font-weight="400" text-anchor="start">Python · 13.1%</text>
 <rect x="852.0282712921779" y="87" width="67.52622617583874" height="17" rx="0" fill="#e34c26"/>
 <rect x="26" y="152" width="12" height="12" rx="3" fill="#e34c26"/>
-<text x="46" y="162" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#ecf5ff" font-weight="400" text-anchor="start">HTML · 7.1%</text>
+<text x="46" y="162" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#f5f0ff" font-weight="400" text-anchor="start">HTML · 7.1%</text>
 <rect x="919.5544974680166" y="87" width="40.14788652973877" height="17" rx="0" fill="#f34b7d"/>
 <rect x="345" y="152" width="12" height="12" rx="3" fill="#f34b7d"/>
-<text x="365" y="162" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#ecf5ff" font-weight="400" text-anchor="start">C++ · 4.2%</text>
+<text x="365" y="162" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#f5f0ff" font-weight="400" text-anchor="start">C++ · 4.2%</text>
 <rect x="959.7023839977554" y="87" width="14.297616002244538" height="17" rx="0" fill="#8296a9"/>
 <rect x="664" y="152" width="12" height="12" rx="3" fill="#8296a9"/>
-<text x="684" y="162" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#ecf5ff" font-weight="400" text-anchor="start">Other · 1.5%</text>
+<text x="684" y="162" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#f5f0ff" font-weight="400" text-anchor="start">Other · 1.5%</text>
 </svg>
