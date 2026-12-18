@@ -24,7 +24,6 @@ I'm a Computer Science Engineering student focused on building practical softwar
 | [**ReturnIQ**](https://github.com/koushnaik/returnIQ) | A returns and warranty management project that helps customers manage product registrations and warranty claims. | Full-stack · DBMS |
 | [**Portfolio**](https://github.com/koushnaik/Portfolio) | Personal website showcasing projects and web development work. | Web development |
 | [**Personal Health Score**](https://github.com/koushnaik/Personalheathscore) | A C++ project that calculates a personal health score from user-provided inputs. | C++ · Programming fundamentals |
-
 | [**MovieFlix**](https://github.com/koushnaik/MOVIEFLIX) | Movie discovery interface with detail pages, favorites, and theme switching. | React · Vite |
 | [**Task Management System**](https://github.com/koushnaik/SIPASSIGNMENT) | Task creation, editing, completion filters, and local browser storage. | React · JavaScript |
 | [**Namma Karwar**](https://github.com/koushnaik/tourism) | Uttara Kannada travel guide demo featuring destinations, stories, maps, and a gallery. | HTML · CSS · JavaScript |
