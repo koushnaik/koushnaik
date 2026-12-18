@@ -11,8 +11,8 @@ from urllib.request import Request, urlopen
 ROOT = Path(__file__).resolve().parent
 ASSETS = ROOT
 USER = os.environ.get("PROFILE_USER", "koushnaik")
-BG, BORDER, TEXT, MUTED, TEAL = "#101827", "#26394f", "#ecf5ff", "#a9bdcf", "#46e0c4"
-LEVELS = ["#202f43", "#17585e", "#16877e", "#28b9a7", "#46e0c4"]
+BG, BORDER, TEXT, MUTED, TEAL = "#171529", "#3a3158", "#f5f0ff", "#c4b9dc", "#c4a7ff"
+LEVELS = ["#2c2740", "#514178", "#7755af", "#9b77dc", "#c4a7ff"]
 LANG_COLORS = {"C++":"#f34b7d","Python":"#3572a5","JavaScript":"#f1e05a","TypeScript":"#3178c6","HTML":"#e34c26","CSS":"#a98be1","Shell":"#89e051","SQL":"#e38c00"}
 
 def esc(s):
@@ -89,7 +89,7 @@ def activity(data):
     stats=[("CONTRIBUTIONS",data["totalContributions"]),("ACTIVE DAYS",active),("CURRENT STREAK",f"{current}d"),("LONGEST STREAK",f"{longest}d")]
     for i,(name,value) in enumerate(stats):
         x=26+i*240
-        parts.extend([rect(x,86,228,69,"#141f30",9),label(x+13,108,name,13,MUTED,700),label(x+13,141,value,30,TEAL,700)])
+        parts.extend([rect(x,86,228,69,"#211c37",9),label(x+13,108,name,13,MUTED,700),label(x+13,141,value,30,TEAL,700)])
     parts.append(label(26,182,"Year overview",16,TEXT,700))
     # Equal-size weekly columns; exact daily levels come from GitHub.
     levels={"NONE":0,"FIRST_QUARTILE":1,"SECOND_QUARTILE":2,"THIRD_QUARTILE":3,"FOURTH_QUARTILE":4}
