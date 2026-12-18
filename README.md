@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="hero.svg?palette=lavender" alt="Koushik Naik — Computer Science Engineering · AI/ML · Full-stack development" width="100%">
+  <img src="hero-lavender.svg" alt="Koushik Naik — Computer Science Engineering · AI/ML · Full-stack development" width="100%">
 </p>
 
 <p align="center">
@@ -32,7 +32,7 @@ I'm a Computer Science Engineering student focused on building practical softwar
 ## Technical toolkit
 
 <p align="center">
-  <img src="toolkit.svg?palette=lavender" alt="Languages: C++, Python, JavaScript, TypeScript, SQL. Development: React, Node.js, FastAPI, MySQL, Docker. Machine learning: scikit-learn, PyTorch, NumPy, pandas." width="100%">
+  <img src="toolkit-lavender.svg" alt="Languages: C++, Python, JavaScript, TypeScript, SQL. Development: React, Node.js, FastAPI, MySQL, Docker. Machine learning: scikit-learn, PyTorch, NumPy, pandas." width="100%">
 </p>
 
 ## GitHub activity
