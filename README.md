@@ -1,16 +1,52 @@
-## Hi there 👋
+<p align="center">
+  <img src="hero.svg" alt="Koushik Naik — Computer Science Engineering · AI/ML · Full-stack development" width="100%">
+</p>
 
-<!--
-**koushnaik/koushnaik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://github.com/koushnaik?tab=repositories">Repositories</a> ·
+  <a href="https://github.com/koushnaik/Geospatial-AI">GeoFlood AI</a> ·
+  <a href="https://github.com/koushnaik/Portfolio">Portfolio</a>
+</p>
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science Engineering student focused on building practical software at the intersection of **machine learning, full-stack development and data-driven problem solving**.
+
+- Building and learning through hands-on end-to-end projects.
+- Exploring geospatial AI, data analysis and backend systems.
+- Strengthening problem-solving fundamentals with C++ and data structures & algorithms.
+
+## Featured projects
+
+| Project | What it does | Focus |
+| --- | --- | --- |
+| [**GeoFlood AI**](https://github.com/koushnaik/Geospatial-AI) | Research-oriented flood susceptibility analysis combining historical flood and geospatial data with machine learning. | AI/ML · Geospatial data |
+| [**ReturnIQ**](https://github.com/koushnaik/returnIQ) | A returns and warranty management project that helps customers manage product registrations and warranty claims. | Full-stack · DBMS |
+| [**Portfolio**](https://github.com/koushnaik/Portfolio) | Personal website showcasing projects and web development work. | Web development |
+| [**Personal Health Score**](https://github.com/koushnaik/Personalheathscore) | A C++ project that calculates a personal health score from user-provided inputs. | C++ · Programming fundamentals |
+
+## Technical toolkit
+
+<p align="center">
+  <img src="toolkit.svg" alt="Languages: C++, Python, JavaScript, TypeScript, SQL. Development: React, Node.js, FastAPI, MySQL, Docker. Machine learning: scikit-learn, PyTorch, NumPy, pandas." width="100%">
+</p>
+
+## GitHub activity
+
+<p align="center">
+  <a href="https://github.com/koushnaik">
+    <img src="activity.svg" alt="GitHub contribution calendar and 30-day activity tracker" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/koushnaik?tab=repositories">
+    <img src="languages.svg" alt="Language distribution across public, owned repositories" width="100%">
+  </a>
+</p>
+
+<sub>Activity reflects GitHub-reported contributions. The initial language snapshot counts public repositories by primary language; after a successful refresh, the chart uses repository code size, not proficiency. These cards are refreshed automatically when the profile workflow is enabled.</sub>
+
+---
+
+<p align="center"><strong>Learning by building. Building with purpose.</strong></p>

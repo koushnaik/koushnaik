@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="202" viewBox="0 0 1000 202" role="img" aria-label="Repository languages">
+<rect x="1" y="1" width="998" height="200" rx="18" fill="#101827" stroke="#26394f"/>
+<text x="26" y="40" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#ecf5ff" font-weight="700" text-anchor="start">Repository languages</text>
+<text x="26" y="65" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#a9bdcf" font-weight="400" text-anchor="start">Primary-language snapshot · 7 public projects</text>
+<rect x="26" y="87" width="406.2857142857143" height="17" rx="0" fill="#f1e05a"/>
+<rect x="26" y="122" width="12" height="12" rx="3" fill="#f1e05a"/>
+<text x="46" y="132" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#ecf5ff" font-weight="400" text-anchor="start">JavaScript · 42.9%</text>
+<rect x="432.2857142857143" y="87" width="270.85714285714283" height="17" rx="0" fill="#e34c26"/>
+<rect x="345" y="122" width="12" height="12" rx="3" fill="#e34c26"/>
+<text x="365" y="132" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#ecf5ff" font-weight="400" text-anchor="start">HTML · 28.6%</text>
+<rect x="703.1428571428571" y="87" width="135.42857142857142" height="17" rx="0" fill="#f34b7d"/>
+<rect x="664" y="122" width="12" height="12" rx="3" fill="#f34b7d"/>
+<text x="684" y="132" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#ecf5ff" font-weight="400" text-anchor="start">C++ · 14.3%</text>
+<rect x="838.5714285714286" y="87" width="135.42857142857142" height="17" rx="0" fill="#3178c6"/>
+<rect x="26" y="152" width="12" height="12" rx="3" fill="#3178c6"/>
+<text x="46" y="162" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#ecf5ff" font-weight="400" text-anchor="start">TypeScript · 14.3%</text>
+</svg>
